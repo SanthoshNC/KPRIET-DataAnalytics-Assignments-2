@@ -51,7 +51,7 @@ Hands-on labs from Google Cloud Skills Boost platform:
 | 4  | Dataplex: Qwik Start – Console |
 | 5  | Datastore: Qwik Start          |
 
-**Screenshot (same for 3–4):**  
+**Screenshot:**  
 ![Qwik Start Lab](images/Qwik.png)
 
 ---
