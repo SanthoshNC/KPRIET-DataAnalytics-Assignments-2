@@ -11,21 +11,21 @@
 |  |    **Total**                             | **40** |
 
 1. **Dev.to Blog - Data in Cloud**  
-   - Blog URL: `https://paste-your-blog-url-here.com`  
-   - Screenshot: `Paste screenshot link or attach file here`  
+   - Blog URL: https://dev.to/hindu_narmatha_132a576713/data-formats-used-in-data-analytics-59h8  
+   - Screenshot:![alt text](image-4.png)
 
 2. **Kaggle Topic - Discussions**  
-   - Discussion URL: `https://paste-your-kaggle-topic-url-here.com`  
-   - Screenshot: `Paste screenshot link or attach file here`  
+   - Discussion URL: https://www.kaggle.com/discussions/getting-started/610929  
+   - Screenshot: ![alt text](image.png) 
 
 3. **Dataproc: Qwik Start - Console**  
-   - Screenshot: `Paste screenshot link or attach file here` 
+   - Screenshot: ![alt text](image-1.png)
 
 4. **Dataplex: Qwik Start - Console**  
-   - Screenshot: `Paste screenshot link or attach file here` 
+   - Screenshot: ![alt text](image-2.png)
 
 5. **Datastore: Qwik Start**  
-   - Screenshot: `Paste screenshot link or attach file here` 
+   - Screenshot: ![alt text](image-3.png)
 
 6. **Derive Insights from BigQuery Data**  
-   - Badge URL: `https://paste-your-bigquery-badge-url-here.com`  
+   - Badge URL: [`https://paste-your-bigquery-badge-url-here.com`](https://www.skills.google/profile/badges)  
